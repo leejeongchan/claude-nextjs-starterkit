@@ -30,9 +30,11 @@ export function ThemeToggle() {
 
     if (computedTheme === "dark") {
       html.classList.add("dark");
+      html.classList.remove("light");
       html.style.colorScheme = "dark";
     } else {
       html.classList.remove("dark");
+      html.classList.add("light");
       html.style.colorScheme = "light";
     }
   }, [theme, mounted]);
