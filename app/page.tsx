@@ -1,6 +1,7 @@
 import { ArrowRight, Zap, Code2, Palette } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { ThemeToggle } from "@/components/theme-toggle";
 
 export default function Home() {
   return (
@@ -12,7 +13,10 @@ export default function Home() {
             <Code2 className="w-6 h-6" />
             <span className="font-bold text-lg">NextJS Starter</span>
           </div>
-          <Button variant="outline">GitHub</Button>
+          <div className="flex items-center gap-2">
+            <ThemeToggle />
+            <Button variant="outline">GitHub</Button>
+          </div>
         </div>
       </nav>
 

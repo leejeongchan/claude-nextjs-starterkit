@@ -1,13 +1,13 @@
-# Next.js 15 Starter Kit
+# Next.js 16 Starter Kit
 
-Next.js 15 App Router를 기반으로 한 현대적이고 확장 가능한 웹 개발 스타터 키트입니다.
+Next.js 16 App Router를 기반으로 한 현대적이고 확장 가능한 웹 개발 스타터 키트입니다.
 
 ## 🚀 기술 스택
 
-- **Next.js 15** - React 프레임워크 (App Router)
-- **React 19** - RC 버전
+- **Next.js 16** - React 프레임워크 (App Router)
+- **React 19** - Stable 버전
 - **TypeScript** - 타입 안정성
-- **TailwindCSS v4** - CSS 프레임워크 (no config file)
+- **TailwindCSS v4** - CSS 프레임워크 (CSS-first)
 - **shadcn/ui** - 재사용 가능한 UI 컴포넌트
 - **Lucide React** - 아이콘 라이브러리
 - **ESLint** - 코드 품질 관리
@@ -19,15 +19,16 @@ Next.js 15 App Router를 기반으로 한 현대적이고 확장 가능한 웹 �
 ├── app/                    # Next.js App Router
 │   ├── layout.tsx         # 루트 레이아웃
 │   ├── page.tsx           # 홈 페이지
-│   └── globals.css        # 전역 스타일
+│   └── globals.css        # 전역 스타일 (TailwindCSS v4)
 ├── components/            # React 컴포넌트
 │   └── ui/                # shadcn/ui 컴포넌트
 ├── lib/                   # 유틸리티 함수
 ├── public/                # 정적 파일
 ├── package.json           # 프로젝트 의존성
 ├── tsconfig.json          # TypeScript 설정
-├── tailwind.config.ts     # Tailwind CSS 설정
-├── postcss.config.js      # PostCSS 설정
+├── postcss.config.mjs     # PostCSS 설정 (ESM)
+├── components.json        # shadcn/ui 설정
+├── eslint.config.mjs      # ESLint 설정
 └── next.config.ts         # Next.js 설정
 ```
 
@@ -68,24 +69,16 @@ npm start
 - 완전한 타입 안정성
 - 개발 시 IDE 자동완성 지원
 
-### TailwindCSS v4
+### TailwindCSS v4 (CSS-first)
 - 사전 구성된 색상 시스템 (라이트/다크 모드)
+- `@theme inline`을 사용한 CSS 변수 매핑
 - 반응형 디자인 기본 지원
 - 커스텀 테마 변수
 
 ### shadcn/ui 컴포넌트
 - Button
 - Card
-- 커스텀 컴포넌트 추가 가능
-
-### 레이어드 아키텍처
-```
-Controller (Pages/API Routes)
-    ↓
-Service (비즈니스 로직)
-    ↓
-Repository (데이터 접근)
-```
+- 커스텀 컴포넌트 추가 가능 (`npx shadcn@latest add <component>`)
 
 ## 🎨 스타일링 가이드
 
@@ -122,9 +115,6 @@ npm run build
 
 # 프로덕션 시작
 npm start
-
-# 타입 체크
-npm run type-check
 
 # 린트 확인
 npm run lint
