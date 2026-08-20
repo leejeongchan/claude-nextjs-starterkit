@@ -1,0 +1,21 @@
+{
+  "commands": [
+    {
+      "name": "add-detailReport",
+      "description": "Next.js 성능 상세 리포트 생성 - 번들 분석, 라이트하우스 점수, 빌드 시간 추적",
+      "script": "./commands/add-detailReport.ps1",
+      "shell": "pwsh",
+      "platforms": ["win32"],
+      "aliases": ["report", "perf-report", "analyze"],
+      "args": [
+        {
+          "name": "OpenReport",
+          "flag": "-OpenReport",
+          "description": "리포트 생성 후 브라우저에서 자동으로 열기",
+          "optional": true,
+          "type": "boolean"
+        }
+      ]
+    }
+  ]
+}

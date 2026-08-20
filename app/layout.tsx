@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Next.js Starter Kit",
-  description: "Next.js 15 App Router를 사용한 스타터 키트",
+  description: "Next.js 16 App Router를 사용한 스타터 키트",
 };
 
 export default function RootLayout({

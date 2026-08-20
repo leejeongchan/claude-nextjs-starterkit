@@ -25,7 +25,7 @@ export default function Home() {
         <div className="text-center space-y-8">
           <div className="space-y-4">
             <h1 className="text-4xl sm:text-6xl font-bold tracking-tight">
-              Next.js 15와 함께
+              Next.js 16과 함께
               <br />
               <span className="text-primary">빠르게 시작하세요</span>
             </h1>
@@ -54,7 +54,7 @@ export default function Home() {
           <FeatureCard
             icon={<Zap className="w-6 h-6 text-primary" />}
             title="빠른 성능"
-            description="Next.js 15의 최신 기능으로 극도로 최적화된 성능 제공"
+            description="Next.js 16의 최신 기능으로 극도로 최적화된 성능 제공"
           />
           <FeatureCard
             icon={<Code2 className="w-6 h-6 text-primary" />}
@@ -75,8 +75,8 @@ export default function Home() {
           <h2 className="text-2xl font-bold mb-6">포함된 기술 스택</h2>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
-              { name: "Next.js 15", version: "App Router" },
-              { name: "React 19", version: "RC" },
+              { name: "Next.js 16", version: "App Router" },
+              { name: "React 19", version: "최신 버전" },
               { name: "TypeScript", version: "5.6+" },
               { name: "TailwindCSS", version: "4.0" },
               { name: "shadcn/ui", version: "Latest" },
@@ -96,7 +96,7 @@ export default function Home() {
       {/* 푸터 */}
       <footer className="border-t mt-20">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 text-center text-muted-foreground">
-          <p>© 2024 Next.js Starter Kit. 모든 권리는 보유됩니다.</p>
+          <p>© {new Date().getFullYear()} Next.js Starter Kit. 모든 권리는 보유됩니다.</p>
         </div>
       </footer>
     </div>
